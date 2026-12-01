@@ -35,6 +35,7 @@
   "errorScript": "La carte a besoin d’un script qui ne s’est pas chargé. Actualisez la page pour réessayer.",
   "errorBorders": "Les frontières ne se sont pas chargées. Les trajets fonctionnent toujours.",
   "countryNames": {
+    "IS": "Islande",
     "US": "États-Unis", "MX": "Mexique", "IE": "Irlande", "GB": "Royaume-Uni", "FR": "France", "BE": "Belgique",
     "NL": "Pays-Bas", "DE": "Allemagne", "DK": "Danemark", "PL": "Pologne", "CZ": "Tchéquie", "AT": "Autriche", "CH": "Suisse"
   },

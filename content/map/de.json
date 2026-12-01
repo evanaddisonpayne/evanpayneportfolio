@@ -35,6 +35,7 @@
   "errorScript": "Für die Karte fehlt ein Skript, das nicht geladen wurde. Bitte laden Sie die Seite neu.",
   "errorBorders": "Die Ländergrenzen wurden nicht geladen. Die Strecken funktionieren trotzdem.",
   "countryNames": {
+    "IS": "Island",
     "US": "Vereinigte Staaten", "MX": "Mexiko", "IE": "Irland", "GB": "Vereinigtes Königreich", "FR": "Frankreich", "BE": "Belgien",
     "NL": "Niederlande", "DE": "Deutschland", "DK": "Dänemark", "PL": "Polen", "CZ": "Tschechien", "AT": "Österreich", "CH": "Schweiz"
   },

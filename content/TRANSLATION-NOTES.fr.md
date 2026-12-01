@@ -70,4 +70,4 @@ Other choices:
 5. **"Fortune 500" stat label** reads "clients, pour raconter leur innovation de marque et leur RSE", and the Emmy stat reads "Emmy / une émission nommée, que j'ai aidé à fabriquer chez Intercut". The English layout puts "nominated" after the big word, which French grammar can't do neatly. The credit stays "helped make", with no show name and no category.
 6. **"win rate"** kept in English in the Director bullets and the TSC chapter (French marketers say "win rate" or "taux de transformation"; "taux de signature" was my alternative).
 7. **"Hosting" nights** → "les soirées où je reçois" (where I host guests at home). That is the right sense if you mean dinners at your place.
-8. **"Twelve countries"** stays twelve. The map lists 13 country codes including the US, so it's consistent if the count excludes home. Flagging it in case a French reader counts.
+8. **"Thirteen countries"** (was twelve until Iceland, Nov 2026) excludes home. The map lists 14 country codes including the US, so it's consistent if the count excludes home. Flagging it in case a French reader counts.
