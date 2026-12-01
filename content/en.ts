@@ -119,7 +119,7 @@ export const en = {
         "By day I’m Director of Brand & Growth Strategy at The Starr Conspiracy, an AI-native B2B agency. Most of my work is with Work Tech, HR tech, and SaaS companies that have a real product and a market that can’t tell them apart from the next vendor. I help them figure out why, then fix\u00a0it.",
       habits: ["Wrong out loud", "Diagnose, then spend", "I make the\u00a0thing"],
       italic:
-        "Most of my time off goes to getting somewhere new. Twelve countries so far, and I’m nowhere near done. Back in Chicago, my favorite nights are the ones I\u00a0host.",
+        "Most of my time off goes to getting somewhere new. Thirteen countries so far, and I’m nowhere near done. Back in Chicago, my favorite nights are the ones I\u00a0host.",
       more: "Read the long\u00a0version",
       stampsAlt: "Passport stamps: ORD, home base. AMS, someday. PRG, go here.",
     },
@@ -199,7 +199,7 @@ export const en = {
       eyebrow: "Outside of work",
       h2: "I’m usually somewhere\u00a0else.",
       paragraphs: [
-        "Most of my time off goes to getting somewhere new. Twelve countries so far, and I’m nowhere near done. Every new city starts the same way. I find the good bar, then I walk until I’m lost. If you ask me where to go next, I’ll say\u00a0Prague.",
+        "Most of my time off goes to getting somewhere new. Thirteen countries so far, and I’m nowhere near done. Every new city starts the same way. I find the good bar, then I walk until I’m lost. If you ask me where to go next, I’ll say\u00a0Prague.",
         "Back in Chicago, my favorite nights are the ones I\u00a0host. A long table, a big dinner, and friends who stay a lot later than they planned. Lollapalooza is my festival. Industry is my show right now. And late at night it’s Charli XCX, John Summit or Slayyyter, usually while I’m working on something I couldn’t crack during the\u00a0day.",
       ],
       list: [

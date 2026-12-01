@@ -121,7 +121,7 @@ export const de: Dict = {
         "Tagsüber bin ich Director of Brand & Growth Strategy bei The Starr Conspiracy, einer KI-nativen B2B-Agentur. Die meiste Zeit arbeite ich mit Work-Tech-, HR-Tech- und SaaS-Unternehmen, die ein echtes Produkt haben und einen Markt, der sie nicht vom nächsten Anbieter unterscheiden kann. Ich helfe ihnen, das Warum zu finden. Und dann, es zu\u00a0beheben.",
       habits: ["Irren mit\u00a0Ansage", "Erst Diagnose, dann\u00a0Budget", "Ich baue es\u00a0selbst"],
       italic:
-        "Den Großteil meiner freien Zeit verbringe ich damit, an Orte zu kommen, an denen ich noch nie war. Zwölf Länder bisher, und ich bin noch lange nicht fertig. Zurück in Chicago sind mir die Abende am liebsten, an denen ich Gastgeber\u00a0bin.",
+        "Den Großteil meiner freien Zeit verbringe ich damit, an Orte zu kommen, an denen ich noch nie war. Dreizehn Länder bisher, und ich bin noch lange nicht fertig. Zurück in Chicago sind mir die Abende am liebsten, an denen ich Gastgeber\u00a0bin.",
       more: "Die lange Version\u00a0lesen",
       stampsAlt: "Passstempel. ORD, Heimatbasis. AMS, irgendwann. PRG, unbedingt hin.",
     },
@@ -201,7 +201,7 @@ export const de: Dict = {
       eyebrow: "Abseits der Arbeit",
       h2: "Ich bin meistens\u00a0woanders.",
       paragraphs: [
-        "Den Großteil meiner freien Zeit verbringe ich damit, an Orte zu kommen, an denen ich noch nie war. Zwölf Länder bisher, und ich bin noch lange nicht fertig. Jede neue Stadt beginnt gleich. Ich suche die gute Bar, dann laufe ich, bis ich mich verlaufen habe. Wenn Sie mich fragen, wohin als Nächstes, sage ich\u00a0Prag.",
+        "Den Großteil meiner freien Zeit verbringe ich damit, an Orte zu kommen, an denen ich noch nie war. Dreizehn Länder bisher, und ich bin noch lange nicht fertig. Jede neue Stadt beginnt gleich. Ich suche die gute Bar, dann laufe ich, bis ich mich verlaufen habe. Wenn Sie mich fragen, wohin als Nächstes, sage ich\u00a0Prag.",
         "Zurück in Chicago sind mir die Abende am liebsten, an denen ich Gastgeber bin. Ein langer Tisch, ein großes Essen und Freunde, die sehr viel länger bleiben als geplant. Lollapalooza ist mein Festival. Industry ist gerade meine Serie. Und spät in der Nacht laufen Charli XCX, John Summit oder Slayyyter, meistens während ich an etwas sitze, das ich tagsüber nicht geknackt\u00a0habe.",
       ],
       list: [

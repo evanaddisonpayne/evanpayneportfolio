@@ -35,6 +35,7 @@
   "errorScript": "The map needs a script that didn't load. Refresh to try again.",
   "errorBorders": "Country borders didn't load. Routes still work.",
   "countryNames": {
+    "IS": "Iceland",
     "US": "United States", "MX": "Mexico", "IE": "Ireland", "GB": "United Kingdom", "FR": "France", "BE": "Belgium",
     "NL": "Netherlands", "DE": "Germany", "DK": "Denmark", "PL": "Poland", "CZ": "Czechia", "AT": "Austria", "CH": "Switzerland"
   },

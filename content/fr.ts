@@ -120,7 +120,7 @@ export const fr: Dict = {
         "Le jour, je suis Director of Brand & Growth Strategy chez The Starr Conspiracy, une agence B2B nativement IA. Je travaille surtout avec des entreprises Work Tech, HR tech et SaaS qui ont un vrai produit, et un marché incapable de les distinguer du fournisseur d’à côté. Je les aide à comprendre pourquoi, puis je corrige le\u00a0tir.",
       habits: ["Avoir tort tout\u00a0haut", "Diagnostiquer, puis\u00a0dépenser", "Je le fabrique\u00a0moi-\u2060même"],
       italic:
-        "La plupart de mes congés servent à découvrir un endroit nouveau. Douze pays pour l’instant, et je suis loin d’avoir fini. De retour à Chicago, mes soirées préférées sont celles où je\u00a0reçois.",
+        "La plupart de mes congés servent à découvrir un endroit nouveau. Treize pays pour l’instant, et je suis loin d’avoir fini. De retour à Chicago, mes soirées préférées sont celles où je\u00a0reçois.",
       more: "Lire la version\u00a0longue",
       stampsAlt: "Tampons de passeport\u00a0: ORD, port d’attache. AMS, un jour. PRG, allez-y.",
     },
@@ -200,7 +200,7 @@ export const fr: Dict = {
       eyebrow: "En dehors du travail",
       h2: "Je suis généralement\u00a0ailleurs.",
       paragraphs: [
-        "La plupart de mes congés servent à découvrir un endroit nouveau. Douze pays pour l’instant, et je suis loin d’avoir fini. Chaque nouvelle ville commence de la même façon. Je trouve le bon bar, puis je marche jusqu’à me perdre. Si vous me demandez où aller ensuite, je vous répondrai\u00a0Prague.",
+        "La plupart de mes congés servent à découvrir un endroit nouveau. Treize pays pour l’instant, et je suis loin d’avoir fini. Chaque nouvelle ville commence de la même façon. Je trouve le bon bar, puis je marche jusqu’à me perdre. Si vous me demandez où aller ensuite, je vous répondrai\u00a0Prague.",
         "De retour à Chicago, mes soirées préférées sont celles où je reçois. Une longue table, un grand dîner, et des amis qui restent bien plus tard que prévu. Lollapalooza, c’est mon festival. Industry, c’est ma série du moment. Et tard le soir, c’est Charli XCX, John Summit ou Slayyyter, en général pendant que je m’attaque à ce qui m’a résisté dans la\u00a0journée.",
       ],
       list: [
